@@ -4,6 +4,18 @@ A personal CLI for journaling and note-taking in the Zettelkasten style. Notes a
 
 ## Installation
 
+### Homebrew
+
+Until zettler has tagged releases, install the current `main` build from this
+repository tap:
+
+```sh
+brew tap gormanity/zettler https://github.com/gormanity/zettler.git
+brew install --HEAD zettler
+```
+
+### From source
+
 ```sh
 git clone https://github.com/gormanity/zettler.git
 cd zettler
