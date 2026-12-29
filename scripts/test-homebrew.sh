@@ -17,7 +17,7 @@ update v99.0.0
 grep -q 'version "99.0.0"' "$formula"
 for archive in "$tmp"/*.tar.gz; do
   hash=$(shasum -a 256 "$archive" | cut -d' ' -f1)
-  grep -A1 "/$(basename "$archive")\"" "$formula" | grep -q "$hash"
+  grep -A1 "/$(basename "$archive")\"" "$formula" | grep -F "$hash" >/dev/null
 done
 
 cp "$formula" "$tmp/expected"
