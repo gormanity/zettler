@@ -4,10 +4,22 @@ A personal CLI for journaling and note-taking in the Zettelkasten style. Notes a
 
 ## Installation
 
+### mise
+
+After the first signed release, install the prebuilt CLI for macOS, Linux or
+Windows (x86-64 and ARM64) with [mise](https://mise.jdx.dev/):
+
+```sh
+mise use -g packslip:github.com/gormanity/zettler@latest
+```
+
+If you already manage Zettler through mise's Go backend, replace its entry in
+`~/.config/mise/config.toml` under `[tools]` with
+`"packslip:github.com/gormanity/zettler" = "latest"` and run `mise install`.
+
 ### Homebrew
 
-Until zettler has tagged releases, install the current `main` build from this
-repository tap:
+Install the current `main` build from this repository tap:
 
 ```sh
 brew tap gormanity/zettler https://github.com/gormanity/zettler.git
