@@ -27,11 +27,8 @@ See `PROJECT.md` for architecture, design decisions, and planned commands.
 - To push to main: `jj bookmark set main -r <rev>` then `jj git push --branch main`.
   Do NOT use `jj git push --change` — it creates unwanted push-* bookmarks.
 
-### TDD
+### Testing
 
-- Write a failing test first and commit it, then implement.
-- **Do not push failing test commits** — the failing test commit and its paired
-  implementation commit must both exist before pushing.
 - Run tests with `make test` or `go test ./...`.
 
 ### Code Style
